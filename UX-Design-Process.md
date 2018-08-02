@@ -1,0 +1,34 @@
+### UX Checklist
+
+- [ ] **UX Research**
+  - [ ] Review similar projects
+  - [ ] Brainstorm and get users' opinions
+  - [ ] Define KPI
+- [ ] **Plan**
+  - [ ] Define user stories
+  - [ ] Draw flow diagram
+  - [ ] Define red routes
+- [ ] **Prototype**
+  - [ ] Rough brainstorm sketch
+  - [ ] Wireframe
+  - [ ] Prototype (Test Prototype)
+- [ ] **Content/Communication**
+  - [ ] Define App language/persona
+  - [ ] Define content strategy
+  - [ ] Accessibility checks
+- [ ] **Create**
+  - [ ] Define and Create reuseable components
+  - [ ] Create static screens
+  - [ ] Connect to APIs **
+- [ ] **Refine**
+  - [ ] Measure and Optimize performance
+  - [ ] Get User feedback and refine
+  - [ ] Measure against KPI
+- [ ] **Razzmattaz**
+  - [ ] Add transitions
+  - [ ] Add micro interactions
+  - [ ] Add micro copies
+- [ ] **Analyse**
+  - [ ] Define post launch KPIs
+  - [ ] Define test plans
+  - [ ] Include analytics
